@@ -1,4 +1,4 @@
-Digital Library Audit (SQL Project)
+Digi-Lib Audit (SQL Project)
 
 Overview
 This project is a SQL-based system to track book borrowing in a library and analyze overdue books and popular categories.
